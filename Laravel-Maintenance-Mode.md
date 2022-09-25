@@ -29,4 +29,4 @@ To determine if an application has been place in the `down || up` state Artisan 
 **File Doesn't Exist:** The Application is not currently in maintenance mode
 
 ***
-**Previous Page:** [Managing Laravel Processes on Multi-OS](https://github.com/phendron/Laravel/wiki/Managing-Laravel-Processes-on-Multi-OS) | **Next Page:** [Caching in Laravel](https://github.com/phendron/Laravel/wiki/Caching-in-Laravel)
+**Previous Page:** [Managing Laravel Processes on Multi-OS](https://github.com/phendron/Maravel/wiki/Managing-Laravel-Processes-on-Multi-OS) | **Next Page:** [Caching in Laravel](https://github.com/phendron/Maravel/wiki/Caching-in-Laravel)
