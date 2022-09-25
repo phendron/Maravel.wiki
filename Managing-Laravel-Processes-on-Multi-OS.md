@@ -102,4 +102,4 @@ taskkill /F /T /PID [PROCESS ID]
  Now we have succesfully terminated a Laravel Application Process on Microsoft Windows.
 
 ***
-**Previous Page:** [How to boot a Laravel Application](https://github.com/phendron/Laravel/wiki/How-to-Boot-a-Laravel-Application) | **Next Page:** [Laravel Maintenance Mode](https://github.com/phendron/Laravel/wiki/Laravel-Maintenance-Mode)
+**Previous Page:** [How to boot a Laravel Application](https://github.com/phendron/Maravel/wiki/How-to-Boot-a-Laravel-Application) | **Next Page:** [Laravel Maintenance Mode](https://github.com/phendron/Maravel/wiki/Laravel-Maintenance-Mode)
