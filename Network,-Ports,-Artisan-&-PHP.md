@@ -80,4 +80,4 @@ With the port ranges from 1024 - 65535 that we are free to allocate on a system 
 ```
 
 ***
-**Previous Page:** [Environment Configuration In Laravel](https://github.com/phendron/Laravel/wiki/Environment-Configuration-In-Laravel) | **Next Page:** [Monolog Logging with Laravel](https://github.com/phendron/Laravel/wiki/Monolog---Logging-with-Laravel)
+**Previous Page:** [Environment Configuration In Laravel](https://github.com/phendron/Maravel/wiki/Environment-Configuration-In-Laravel) | **Next Page:** [Monolog Logging with Laravel](https://github.com/phendron/Maravel/wiki/Monolog---Logging-with-Laravel)
