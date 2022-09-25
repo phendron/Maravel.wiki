@@ -44,4 +44,4 @@ Upon enabling any of the above caches, various files in specific directories wit
 **Config Cache File Path:** [Laravel Application Directory]/bootstrap/cache/config.php
 
 ***
-**Previous Page:** [Laravel Maintenance Mode](https://github.com/phendron/Laravel/wiki/Laravel-Maintenance-Mode) | **Next Page:** [Environment Configuration In Laravel](https://github.com/phendron/Laravel/wiki/Environment-Configuration-In-Laravel)
+**Previous Page:** [Laravel Maintenance Mode](https://github.com/phendron/Maravel/wiki/Laravel-Maintenance-Mode) | **Next Page:** [Environment Configuration In Laravel](https://github.com/phendron/Maravel/wiki/Environment-Configuration-In-Laravel)
