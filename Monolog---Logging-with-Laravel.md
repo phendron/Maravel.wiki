@@ -104,4 +104,4 @@ The above function `getMonologLog(string $file = "")` takes the Monolog Log file
 ![6ucmv8](https://user-images.githubusercontent.com/89828158/191846513-838b976a-a1d6-44be-a487-9398733a9d4e.jpg)
 
 ***
-**Previous Page:** [Networking, Ports, Artisan & PHP](https://github.com/phendron/Laravel/wiki/Network,-Ports,-Artisan-&-PHP) | **Next Page:** [Databases, Laravel & OS Specific Support](https://github.com/phendron/Laravel/wiki/Databases,-Laravel-&-OS-Specific-Support)
+**Previous Page:** [Networking, Ports, Artisan & PHP](https://github.com/phendron/Maravel/wiki/Network,-Ports,-Artisan-&-PHP) | **Next Page:** [Databases, Laravel & OS Specific Support](https://github.com/phendron/Maravel/wiki/Databases,-Laravel-&-OS-Specific-Support)
