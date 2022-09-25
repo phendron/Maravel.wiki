@@ -52,4 +52,4 @@ And that's how to execute a an instance of a Laravel Application on Microsoft Wi
 
 ***
 
-**Previous Page:** [Maravel Development Wiki](https://github.com/phendron/Laravel/wiki/Maravel---Development-Wiki) | **Next Page:** [Managing Laravel Processes on Multi-OS](https://github.com/phendron/Laravel/wiki/Managing-Laravel-Processes-on-Multi-OS)
+**Previous Page:** [Maravel Development Wiki](https://github.com/phendron/Maravel/wiki/Maravel---Development-Wiki) | **Next Page:** [Managing Laravel Processes on Multi OS](https://github.com/phendron/Maravel/wiki/Managing-Laravel-Processes-on-Multi-OS)
