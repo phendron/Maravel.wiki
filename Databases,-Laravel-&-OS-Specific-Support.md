@@ -138,4 +138,4 @@ install_packages.add(new package('mssql', true, 'https://packages.microsoft.com/
 ```
 ![6uhzbm](https://user-images.githubusercontent.com/89828158/192071914-2658ff07-72a9-45b6-b690-8a0ddc3b2441.jpg)
 ***
-**Previous Page:** [Monolog Logging with Laravel](https://github.com/phendron/Laravel/wiki/Monolog---Logging-with-Laravel) | **Next Page:** [Find installed Databases Application OS Specific](https://github.com/phendron/Laravel/wiki/Find-installed-Databases-Application---OS-Specific)
+**Previous Page:** [Monolog Logging with Laravel](https://github.com/phendron/Maravel/wiki/Monolog---Logging-with-Laravel) | **Next Page:** [Find installed Databases Application OS Specific](https://github.com/phendron/Maravel/wiki/Find-installed-Databases-Application---OS-Specific)
