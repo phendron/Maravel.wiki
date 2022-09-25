@@ -85,4 +85,4 @@ $content_lines = explode("\n", $environment_configuration_file_content);
 ```
 
 ***
-**Previous Page:** [Caching in Laravel](https://github.com/phendron/Laravel/wiki/Caching-in-Laravel) | **Next Page:** [Networking, Ports, Artisan & PHP](https://github.com/phendron/Laravel/wiki/Network,-Ports,-Artisan-&-PHP)
+**Previous Page:** [Caching in Laravel](https://github.com/phendron/Maravel/wiki/Caching-in-Laravel) | **Next Page:** [Networking, Ports, Artisan & PHP](https://github.com/phendron/Maravel/wiki/Network,-Ports,-Artisan-&-PHP)
